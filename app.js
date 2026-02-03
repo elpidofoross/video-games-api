@@ -7,12 +7,12 @@ const gameRoutes = require("./routes/gameRoutes");
 
 const app = express();
 
-// ✅ Middlewares FIRST
+
 app.use(cors());
-app.use(express.json());         // 👈 αυτό πρέπει να είναι πριν τα routes
+app.use(express.json());        
 app.use(morgan("dev"));
 
-// ✅ Routes AFTER
+
 app.use("/auth", authRoutes);
 app.use("/games", gameRoutes);
 
